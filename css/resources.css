@@ -119,3 +119,23 @@ main #about .about-text p {
 main #about blockquote {
     margin-top: 20px;
 }
+@media (max-width: 900px) {
+    #projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    #projects {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-content img {
+        max-width: 100%;
+        height: auto;
+    }
+}
