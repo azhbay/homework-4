@@ -82,3 +82,40 @@
         transform: translateY(0);
     }
 }
+main #about {
+    display: block;
+}
+
+main #about h2 {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+main #about .about-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+main #about .about-content img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+main #about .about-text {
+    flex: 1;
+    min-width: 0;
+}
+
+main #about .about-text p {
+    margin-top: 0;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+main #about blockquote {
+    margin-top: 20px;
+}

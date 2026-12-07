@@ -49,3 +49,20 @@ hr {
     border-top: 1px solid #cccccc;
     margin: 20px 0;
 }
+#about {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+#about img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.about-text {
+    flex: 1;
+}
