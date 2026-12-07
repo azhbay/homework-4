@@ -139,3 +139,11 @@ main #about blockquote {
         height: auto;
     }
 }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #1d5f8a;
+    outline-offset: 3px;
+}
